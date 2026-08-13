@@ -1,0 +1,35 @@
+{
+  "hook": {
+    "address": "0xdDC52E0aF031A82CbE01C5BE35B5B8A484396088",
+    "chain": "robinhood",
+    "chainId": 4663,
+    "name": "MidasRWAHook",
+    "description": "Launch hook for tokens quoted in real-world assets (Robinhood Chain Stock Tokens, stablecoins, or ETH). 1.00% steady-state swap fee split between liquidity providers (0.35%), a GOLD buy-and-burn (0.35%), the pool deployer (0.22%), and a template royalty (0.08%). An 8.00% launch fee decays linearly to steady state over 120 seconds and sells pay 1.5x the buy fee. Burn proceeds are batched through a permissionless sweep guarded by a rate limit, a self-maintained reference-price band, and a slippage floor. No owner, no setters, no upgrade path; all rates are compile-time constants. Unaudited.",
+    "deployer": "",
+    "verifiedSource": true,
+    "auditUrl": ""
+  },
+  "flags": {
+    "beforeInitialize": true,
+    "afterInitialize": false,
+    "beforeAddLiquidity": false,
+    "afterAddLiquidity": false,
+    "beforeRemoveLiquidity": false,
+    "afterRemoveLiquidity": false,
+    "beforeSwap": true,
+    "afterSwap": false,
+    "beforeDonate": false,
+    "afterDonate": false,
+    "beforeSwapReturnsDelta": true,
+    "afterSwapReturnsDelta": false,
+    "afterAddLiquidityReturnsDelta": false,
+    "afterRemoveLiquidityReturnsDelta": false
+  },
+  "properties": {
+    "dynamicFee": true,
+    "upgradeable": false,
+    "requiresCustomSwapData": false,
+    "vanillaSwap": false,
+    "swapAccess": "none"
+  }
+}

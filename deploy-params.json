@@ -1,0 +1,18 @@
+{
+  "chainId": 4663,
+  "network": "Robinhood Chain",
+  "poolManager": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+  "gold": "0xD40Cc7c09869Ba402d5cA322839Bb150a36827f0",
+  "royaltyRecipient": "0x7689f33dac018e92A33EF6F49CC51D150544f393",
+  "create2Deployer": "0x4e59b44847b379578588920cA78FbF26c0B4956C",
+  "salt": "0x000000000000000000000000000000000000000000000000000000000000d310",
+  "predictedHookAddress": "0xdDC52E0aF031A82CbE01C5BE35B5B8A484396088",
+  "initCodeHash": "0xef9c9770a1df4498dbb4c1e5062d8f6edf6403e39ec804b9efa453d76c6d2db8",
+  "compiler": {
+    "version": "0.8.26",
+    "optimizer": true,
+    "runs": 200,
+    "viaIR": true,
+    "evmVersion": "cancun"
+  }
+}
