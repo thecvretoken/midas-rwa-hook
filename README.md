@@ -3,7 +3,7 @@
 A Uniswap v4 hook for tokens launched against a real-world-asset quote token — Robinhood Chain Stock Tokens (NVDA, AAPL, TSLA, …), stablecoins, or ETH.
 
 **Chain:** Robinhood Chain (4663)
-**Status:** compiles clean, **unaudited**, not yet deployed
+**Status:** compiles clean, **unaudited**, deployed and verified
 **Author:** Midas
 
 ---
@@ -110,3 +110,8 @@ Pools quoted in tokenized equities trade a security on one leg. Deploying a pool
 ## License
 
 MIT
+
+## Live
+
+- Contract: [0xC97C22C241EcD0B9fb5656307e47C8a674ee2088](https://robinhoodchain.blockscout.com/address/0xC97C22C241EcD0B9fb5656307e47C8a674ee2088) — verified, Robinhood Chain (4663)
+- Deploy tx: [0x02d3b788…52c](https://robinhoodchain.blockscout.com/tx/0x02d3b78870b50cb23abe4dff770aef3ff04cb2c8b8498f6360b833d86e92552c)
