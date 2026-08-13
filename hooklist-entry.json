@@ -1,6 +1,6 @@
 {
   "hook": {
-    "address": "0xdDC52E0aF031A82CbE01C5BE35B5B8A484396088",
+    "address": "0xC97C22C241EcD0B9fb5656307e47C8a674ee2088",
     "chain": "robinhood",
     "chainId": 4663,
     "name": "MidasRWAHook",

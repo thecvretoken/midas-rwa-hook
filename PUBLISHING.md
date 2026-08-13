@@ -47,10 +47,10 @@ cd ~/midas-rwa && forge create src/MidasRWAHook.sol:MidasRWAHook \
     0x8366a39CC670B4001A1121B8F6A443A643e40951 \
     0xD40Cc7c09869Ba402d5cA322839Bb150a36827f0 \
     0x7689f33dac018e92A33EF6F49CC51D150544f393 \
-  --salt 0x000000000000000000000000000000000000000000000000000000000000d310
+  --salt 0x330571ff484e3c7134679c8aa861263936cbdcf9677c3476d276929b0d9e97d0
 ```
 
-Expected address: **`0xdDC52E0aF031A82CbE01C5BE35B5B8A484396088`**
+Expected address: **`0xC97C22C241EcD0B9fb5656307e47C8a674ee2088`**
 
 If it lands anywhere else, stop — the bytecode differs from what was mined and the permission bits won't validate. `BaseHook`'s constructor calls `_validateHookAddress`, so a wrong address reverts the deploy rather than shipping a broken hook. That's the safety net; heed it rather than working around it.
 
@@ -58,7 +58,7 @@ If it lands anywhere else, stop — the bytecode differs from what was mined and
 
 ```bash
 cd ~/midas-rwa && forge verify-contract \
-  0xdDC52E0aF031A82CbE01C5BE35B5B8A484396088 \
+  0xC97C22C241EcD0B9fb5656307e47C8a674ee2088 \
   src/MidasRWAHook.sol:MidasRWAHook \
   --chain-id 4663 \
   --verifier blockscout \
@@ -72,7 +72,7 @@ cd ~/midas-rwa && forge verify-contract \
 Blockscout's spinner can hang while the job succeeds server-side — you hit this with CVRE. Check directly instead of resubmitting:
 
 ```bash
-curl -s "https://robinhoodchain.blockscout.com/api?module=contract&action=getsourcecode&address=0xdDC52E0aF031A82CbE01C5BE35B5B8A484396088" | head -c 400
+curl -s "https://robinhoodchain.blockscout.com/api?module=contract&action=getsourcecode&address=0xC97C22C241EcD0B9fb5656307e47C8a674ee2088" | head -c 400
 ```
 
 ## 5. Uniswap hooklist
@@ -84,7 +84,7 @@ Submission is an issue, not a PR: <https://github.com/Uniswap/hooklist/issues/ne
 Their workflow fetches your verified source, decodes the flags from the address bitmask, and opens the PR itself. Provide:
 
 - **Chain:** Robinhood Chain (4663)
-- **Address:** `0xdDC52E0aF031A82CbE01C5BE35B5B8A484396088`
+- **Address:** `0xC97C22C241EcD0B9fb5656307e47C8a674ee2088`
 - **Name:** MidasRWAHook
 - **Description:** *Launch hook for tokens quoted in real-world assets. 1.00% steady-state fee split between LPs (0.35%), a GOLD buy-and-burn (0.35%), the pool deployer (0.22%), and a template royalty (0.08%). 8.00% launch fee decaying to steady state over 120 seconds; sells pay 1.5x buys. No owner, no setters, immutable.*
 - **Deployer:** the address you deploy from

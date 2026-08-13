@@ -81,8 +81,8 @@ Parameters in `deploy-params.json`. Verified against the official Uniswap deploy
 | GOLD | `0xD40Cc7c09869Ba402d5cA322839Bb150a36827f0` |
 | Royalty recipient | `0x7689f33dac018e92A33EF6F49CC51D150544f393` |
 | CREATE2 deployer | `0x4e59b44847b379578588920cA78FbF26c0B4956C` |
-| Salt | `0x000000000000000000000000000000000000000000000000000000000000d310` |
-| Predicted hook address | `0xdDC52E0aF031A82CbE01C5BE35B5B8A484396088` |
+| Salt | `0x330571ff484e3c7134679c8aa861263936cbdcf9677c3476d276929b0d9e97d0` |
+| Predicted hook address | `0xC97C22C241EcD0B9fb5656307e47C8a674ee2088` |
 
 The predicted address is only valid for exactly these constructor arguments and this compiler configuration (solc 0.8.26, optimizer on, 200 runs, viaIR, cancun). Change any of them and the salt must be re-mined.
 
